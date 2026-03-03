@@ -13,9 +13,9 @@ Soy un estudiante apasionado por la tecnología y el aprendizaje constante. A lo
 - **Desarrollo web:** HTML, CSS, JS y React
 - **Desarrollo mobile:** React Native
 - **Librerías:** Pandas, Keras, TensorFlow  
-- **Bases de datos:** Oracle, PostgreSQL, MySQL
+- **Bases de datos:** Oracle, PostgreSQL, MySQL, Redis
 - **Frameworks:** Django, DRF, Express, FastAPI
-- **Data Engineering:** Pentaho, Pandas, Airflow
+- **Data Engineering:** Pentaho, Airflow
 
 ---
 Estoy siguiendo el itinerario de **Ciencia de Datos**, donde estoy profundizando en técnicas de análisis, visualización y aprendizaje automático. Me interesa combinar el desarrollo de software con la capacidad de extraer valor de los datos.
